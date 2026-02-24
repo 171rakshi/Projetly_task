@@ -1,0 +1,70 @@
+NEW LOCATORS TO ADD TO EXCEL FILE
+===================================
+
+Locator Name: second_checkbox
+Method: xpath
+Value: (//label[@class='form-check-label'])[2]
+
+Locator Name: date_field_flatpickr
+Method: xpath
+Value: //input[contains(@class, 'flatpickr')]
+
+Locator Name: close_button_xmark
+Method: xpath
+Value: //i[@class='fa-regular fa-xmark']
+
+Locator Name: delete_button_template
+Method: xpath
+Value: //button[contains(text(), 'Delete')]
+
+Locator Name: no_results_message
+Method: xpath
+Value: //*[contains(text(), 'No') or contains(text(), 'not found') or contains(text(), 'No results')]
+
+Locator Name: cancel_button
+Method: xpath
+Value: //button[contains(text(), 'Cancel')]
+
+Locator Name: cancel_button_secondary
+Method: xpath
+Value: //button[@class='btn btn-secondary']
+
+Locator Name: add_custom_template_button
+Method: xpath
+Value: //button[contains(text(), 'Add Custom Template')]
+
+Locator Name: template_name_agile
+Method: xpath
+Value: //span[contains(text(), 'Agile Development Template')]
+
+Locator Name: delete_task_button
+Method: xpath
+Value: //i[contains(@class, 'fa-trash')]
+
+Locator Name: confirm_delete_button
+Method: xpath
+Value: //button[contains(text(), 'Yes, Delete It!')]
+
+Locator Name: confirm_delete_button_normalized
+Method: xpath
+Value: //button[normalize-space()='Yes, Delete It!']
+
+Locator Name: confirm_delete_button_css
+Method: css selector
+Value: button.btn-danger
+
+Locator Name: confirm_delete_button_swal
+Method: css selector
+Value: button.swal2-confirm
+
+Locator Name: form_link
+Method: xpath
+Value: //a[contains(@href, 'form') or contains(text(), 'form')]
+
+Locator Name: delete_form_button
+Method: xpath
+Value: //i[contains(@class, 'fa-times') or contains(@class, 'fa-close') or contains(@class, 'fa-xmark')]
+
+===================================
+TOTAL: 16 NEW LOCATORS
+===================================
